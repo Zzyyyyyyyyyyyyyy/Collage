@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="grad7" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="48" fill="#1f2937"/>
+  <polygon points="60,340 200,60 340,340" fill="url(#grad7)" opacity="0.85"/>
+  <polygon points="120,320 200,180 280,320" fill="#f8fafc" opacity="0.12"/>
+</svg>

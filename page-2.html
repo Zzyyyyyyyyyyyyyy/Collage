@@ -1,0 +1,229 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Collage Studio — Distributed studio network</title>
+    <meta
+      name="description"
+      content="Explore the Collage Studio network of distributed labs, their case studies, and the shared moodboard library."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+    />
+    <link rel="stylesheet" href="styles/common.css" />
+    <link rel="stylesheet" href="styles/page-2.css" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                DEFAULT: '#0ea5e9',
+                sea: '#22d3ee',
+                dusk: '#6366f1',
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  </head>
+  <body class="bg-slate-100">
+    <div class="site-stage">
+      <header class="site-nav" data-aos="fade-down">
+        <div class="site-nav__wrapper">
+          <a class="site-nav__logo" href="index.html">Collage Studio</a>
+          <nav class="site-nav__links">
+            <a class="site-nav__link" data-site-nav-link href="index.html">Home</a>
+            <a class="site-nav__link" data-site-nav-link href="page-2.html">Studios</a>
+            <a class="site-nav__link" data-site-nav-link href="page-3.html">Insights</a>
+          </nav>
+        </div>
+      </header>
+      <main class="site-stage__main">
+        <section class="section-shell" data-aos="fade-up">
+          <header class="section-shell__header">
+            <p class="section-shell__eyebrow">Studios</p>
+            <h1 class="section-shell__title">
+              A distributed network crafting adaptive environments and interactive stories.
+            </h1>
+            <p class="section-shell__lead">
+              Each studio blends local culture with emergent tools. Together they explore sensory futures,
+              regenerative systems, and human-centred technology.
+            </p>
+          </header>
+          <div class="case-studies">
+            <article class="case-studies__panel case-studies__panel--accent" data-aos="zoom-in">
+              <h2 class="case-studies__title">Flux Atelier · San Francisco</h2>
+              <div class="case-studies__meta">
+                <span>Creative AI prototyping</span>
+                <span>Spatial computing</span>
+                <span>Fabrication lab</span>
+              </div>
+              <p>
+                Rapid speculative sprints exploring conversational environments, adaptive lighting, and procedural
+                storytelling for early-stage product teams.
+              </p>
+            </article>
+            <article class="case-studies__panel" data-aos="zoom-in" data-aos-delay="120">
+              <h2 class="case-studies__title">Tide Observatory · Copenhagen</h2>
+              <div class="case-studies__meta">
+                <span>Bio-material research</span>
+                <span>Sound design</span>
+                <span>Immersive theatre</span>
+              </div>
+              <p>
+                Multi-sensory residencies combining marine acoustics, speculative biology, and responsive visuals
+                for cultural institutions.
+              </p>
+            </article>
+            <article class="case-studies__panel" data-aos="zoom-in" data-aos-delay="180">
+              <h2 class="case-studies__title">Signal Garden · Singapore</h2>
+              <div class="case-studies__meta">
+                <span>Urban experience design</span>
+                <span>Mixed-reality research</span>
+                <span>XR pedagogy</span>
+              </div>
+              <p>
+                Designing restorative city-scale experiences, blending climate-responsive systems, XR learning, and
+                intergenerational storytelling.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-shell" data-aos="fade-up">
+          <header class="section-shell__header">
+            <p class="section-shell__eyebrow">Moodboard Library</p>
+            <h2 class="section-shell__title">Shared visual resources across every studio.</h2>
+          </header>
+          <div class="media-grid media-grid--moodboard">
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in">
+              <div class="media-grid__image">
+                <img src="assets/images/art-01.svg" alt="Teal glass sculpture" />
+              </div>
+              <figcaption class="media-grid__caption">Glass refraction study</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="40">
+              <div class="media-grid__image">
+                <img src="assets/images/art-02.svg" alt="Ribbon energy" />
+              </div>
+              <figcaption class="media-grid__caption">Motion sampling sweep</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="80">
+              <div class="media-grid__image">
+                <img src="assets/images/art-03.svg" alt="Radial light" />
+              </div>
+              <figcaption class="media-grid__caption">Dawn palette reference</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="120">
+              <div class="media-grid__image">
+                <img src="assets/images/art-04.svg" alt="Waveform shapes" />
+              </div>
+              <figcaption class="media-grid__caption">Sound-as-light prototype</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="160">
+              <div class="media-grid__image">
+                <img src="assets/images/art-05.svg" alt="Circular bloom" />
+              </div>
+              <figcaption class="media-grid__caption">Projection blending test</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="200">
+              <div class="media-grid__image">
+                <img src="assets/images/art-06.svg" alt="Line frequency" />
+              </div>
+              <figcaption class="media-grid__caption">Sensor choreography</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="240">
+              <div class="media-grid__image">
+                <img src="assets/images/art-07.svg" alt="Triangle composition" />
+              </div>
+              <figcaption class="media-grid__caption">Spatial hierarchy sketch</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="280">
+              <div class="media-grid__image">
+                <img src="assets/images/art-08.svg" alt="Orange ellipse" />
+              </div>
+              <figcaption class="media-grid__caption">Light diffusion capture</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="320">
+              <div class="media-grid__image">
+                <img src="assets/images/art-09.svg" alt="Purple portal" />
+              </div>
+              <figcaption class="media-grid__caption">Holographic surface</figcaption>
+            </figure>
+            <figure class="media-grid__item media-grid__item--moodboard" data-aos="zoom-in" data-aos-delay="360">
+              <div class="media-grid__image">
+                <img src="assets/images/art-10.svg" alt="Cyan prism" />
+              </div>
+              <figcaption class="media-grid__caption">Prototype environment</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section-shell" data-aos="fade-up">
+          <header class="section-shell__header">
+            <p class="section-shell__eyebrow">Engagement Model</p>
+            <h2 class="section-shell__title">Adaptive partnership timeline for global collaborations.</h2>
+            <p class="section-shell__lead">
+              From discovery to deployment, we choreograph each engagement alongside local partners to guarantee
+              contextual impact and knowledge transfer.
+            </p>
+          </header>
+          <div class="timeline">
+            <article class="timeline__item" data-aos="fade-up">
+              <h3 class="timeline__heading">Pulse mapping</h3>
+              <p class="timeline__copy">
+                Rapid field research, community interviews, and sensing labs surface local narratives and ambient
+                cues that anchor the work.
+              </p>
+            </article>
+            <article class="timeline__item" data-aos="fade-up" data-aos-delay="80">
+              <h3 class="timeline__heading">Hybrid prototyping</h3>
+              <p class="timeline__copy">
+                Cross-studio crews converge to co-create prototypes that blend physical fabrication, responsive
+                lighting, and computational storytelling.
+              </p>
+            </article>
+            <article class="timeline__item" data-aos="fade-up" data-aos-delay="140">
+              <h3 class="timeline__heading">Immersive deployment</h3>
+              <p class="timeline__copy">
+                Installation, orchestration, and knowledge transfer ensure the experience grows with its audience
+                long after launch.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <div class="site-footer__inner">
+          <span>© <span id="year"></span> Collage Studio Collective</span>
+          <a href="mailto:hello@collage.studio" class="text-brand">hello@collage.studio</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+    <script src="scripts/common.js" defer></script>
+    <script src="scripts/page-2.js" defer></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const yearEl = document.getElementById('year');
+        if (yearEl) {
+          yearEl.textContent = new Date().getFullYear();
+        }
+      });
+    </script>
+  </body>
+</html>

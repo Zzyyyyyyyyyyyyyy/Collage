@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="56" fill="#020617"/>
+  <rect x="40" y="40" width="320" height="320" rx="48" fill="url(#grad4)" fill-opacity="0.8"/>
+  <path d="M120 280c24-48 56-72 112-72s88 24 112 72" stroke="#f8fafc" stroke-opacity="0.4" stroke-width="22" stroke-linecap="round" fill="none"/>
+</svg>

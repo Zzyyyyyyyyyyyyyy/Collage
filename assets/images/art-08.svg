@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="grad8" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="62" fill="#0b1120"/>
+  <ellipse cx="200" cy="220" rx="160" ry="120" fill="url(#grad8)" fill-opacity="0.8"/>
+  <path d="M140 140c0 33 26 60 60 60s60-27 60-60" stroke="#f8fafc" stroke-opacity="0.25" stroke-width="16" stroke-linecap="round" fill="none"/>
+</svg>
