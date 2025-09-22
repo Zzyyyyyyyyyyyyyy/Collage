@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Collage Studio — Future-forward design collective</title>
+    <title>Collage Studio - Future-forward design collective</title>
     <meta
       name="description"
       content="Collage Studio curates immersive visual stories through art direction, research, and motion. Explore our multi-page showcase."
@@ -14,10 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
-    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
     <link rel="stylesheet" href="styles/common.css" />
     <link rel="stylesheet" href="styles/index.css" />
     <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
@@ -50,15 +47,39 @@
           </nav>
         </div>
       </header>
-      <main class="site-stage__main">
-        <section class="section-shell" data-aos="fade-up" id="placeholder-section"></section>
+      <main class="site-stage__main site-stage__main--index">
+        <section class="collage-stage" data-aos="fade-up" id="collage" aria-label="Subway backdrop">
+          <div class="collage-stage__grid">
+            <figure class="collage-stage__tile collage-stage__tile--model" style="--col-start: 1; --col-end: 5; --row-start: 1; --row-end: 5;">
+              <img src="assets/images/index/model.png" alt="Model silhouette with neon lighting" loading="lazy" />
+            </figure>
+            <figure class="collage-stage__tile collage-stage__tile--light" style="--col-start: 5; --col-end: 8; --row-start: 1; --row-end: 4;">
+              <img src="assets/images/index/light.png" alt="Abstract subway light streaks" loading="lazy" />
+            </figure>
+            <figure class="collage-stage__tile collage-stage__tile--union" style="--col-start: 8; --col-end: 13; --row-start: 1; --row-end: 6;">
+              <img src="assets/images/index/unionsquare.png" alt="Union Square skyline at dusk" loading="lazy" />
+            </figure>
+            <figure class="collage-stage__tile collage-stage__tile--face" style="--col-start: 1; --col-end: 5; --row-start: 5; --row-end: 9;">
+              <img src="assets/images/index/face.png" alt="Soft focus commuter portrait" loading="lazy" />
+            </figure>
+            <figure class="collage-stage__tile collage-stage__tile--notebook" style="--col-start: 5; --col-end: 8; --row-start: 4; --row-end: 9;">
+              <img src="assets/images/index/notebook.png" alt="Sketchbook resting on subway bench" loading="lazy" />
+            </figure>
+            <figure class="collage-stage__tile collage-stage__tile--texture" style="--col-start: 8; --col-end: 12; --row-start: 5; --row-end: 9;">
+              <img src="assets/images/index/texture.png" alt="Concrete texture close-up" loading="lazy" />
+            </figure>
+            <figure class="collage-stage__tile collage-stage__tile--cup" style="--col-start: 1; --col-end: 4; --row-start: 9; --row-end: 13;">
+              <img src="assets/images/index/coofecup.png" alt="Takeaway coffee cup on metal surface" loading="lazy" />
+            </figure>
+            <figure class="collage-stage__tile collage-stage__tile--clock" style="--col-start: 4; --col-end: 8; --row-start: 9; --row-end: 13;">
+              <img src="assets/images/index/timeclock.png" alt="Station clock glowing over platform" loading="lazy" />
+            </figure>
+            <figure class="collage-stage__tile collage-stage__tile--car" style="--col-start: 8; --col-end: 13; --row-start: 9; --row-end: 13;">
+              <img src="assets/images/index/Inside%20Subway.png" alt="Interior of the subway carriage" loading="lazy" />
+            </figure>
+          </div>
+        </section>
       </main>
-      <footer class="site-footer">
-        <div class="site-footer__inner">
-          <span>© <span id="year"></span> Collage Studio Collective</span>
-          <a href="mailto:hello@collage.studio" class="text-brand">hello@collage.studio</a>
-        </div>
-      </footer>
     </div>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
@@ -74,3 +95,8 @@
     </script>
   </body>
 </html>
+
+
+
+
+

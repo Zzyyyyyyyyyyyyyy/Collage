@@ -1,4 +1,47 @@
-﻿/* Page 2 specific layouts */
+﻿#studio-collage {
+  position: relative;
+  min-height: clamp(60vh, 70vw, 80vh);
+  padding: clamp(3rem, 6vw, 5rem);
+  border-radius: clamp(2rem, 5vw, 3.25rem);
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.58), rgba(15, 23, 42, 0.35)),
+    url("../assets/images/page-2/Inside%20Subway.png") center/cover no-repeat;
+  box-shadow: 0 22px 44px rgba(15, 23, 42, 0.22);
+  color: var(--text-inverted);
+  overflow: hidden;
+}
+
+#studio-collage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(30, 64, 175, 0.55), rgba(14, 165, 233, 0.3));
+  pointer-events: none;
+}
+
+#studio-collage .section-shell__header {
+  position: relative;
+  z-index: 1;
+  max-width: min(520px, 75vw);
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+  color: inherit;
+}
+
+#studio-collage .section-shell__eyebrow {
+  color: rgba(224, 231, 255, 0.82);
+}
+
+#studio-collage .section-shell__lead {
+  color: rgba(248, 250, 252, 0.85);
+}
+
+@media (max-width: 640px) {
+  #studio-collage {
+    min-height: clamp(55vh, 90vw, 70vh);
+    padding: clamp(2rem, 8vw, 3rem);
+  }
+}
+
+/* Page 2 specific layouts */
 .case-studies {
   display: grid;
   gap: clamp(2rem, 4vw, 3rem);
@@ -88,3 +131,4 @@
     color: rgba(248, 250, 252, 0.72);
   }
 }
+
