@@ -14,10 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/aos@2.3.1/dist/aos.css"
-    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
     <link rel="stylesheet" href="styles/common.css" />
     <link rel="stylesheet" href="styles/page-2.css" />
     <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
@@ -39,31 +36,56 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
   </head>
-  <body class="bg-slate-100">
+  <body class="bg-slate-100" data-page-id="studios">
     <div class="site-stage">
-      <header class="site-nav" data-aos="fade-down">
-        <div class="site-nav__wrapper">
-          <a class="site-nav__logo" href="index.html">Collage Studio</a>
-          <nav class="site-nav__links">
-            <a class="site-nav__link" data-site-nav-link href="index.html">Home</a>
-            <a class="site-nav__link" data-site-nav-link href="page-2.html">Studios</a>
-            <a class="site-nav__link" data-site-nav-link href="page-3.html">Insights</a>
-          </nav>
-        </div>
-      </header>
       <main class="site-stage__main">
         <section class="section-shell" data-aos="fade-up" id="studio-collage">
           <div class="section-shell__header" data-aos="fade-up" data-aos-delay="60">
-            <span class="section-shell__eyebrow">Nomadic grid studies</span>
-            <h1 class="section-shell__title">Distributed lab collage with layered vantage points.</h1>
-            <p class="section-shell__lead">
-              A radial collage assembled from the roaming studio dossiers. We sample rail-line light leaks, annotate the
-              modular research rituals, and pin gradients that tether each residency back to the collective atlas.
-            </p>
+            <h1 class="section-shell__title">Drifting Memories</h1>
+          </div>
+
+          <div class="studio-collage" data-aos="zoom-in" data-aos-delay="120">
+            <div class="studio-collage__halo studio-collage__halo--outer"></div>
+            <div class="studio-collage__halo studio-collage__halo--inner"></div>
+            <div class="studio-collage__grid">
+              <figure class="studio-collage__tile studio-collage__tile--alpha">
+                <img src="assets/images/page-2/2.png" alt="Studio residency moodboard layers" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--beta">
+                <img src="assets/images/page-2/3.png" alt="Research sketches on tracing paper" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--gamma">
+                <img src="assets/images/page-2/4.png" alt="Topographic textile swatches" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--delta">
+                <img src="assets/images/page-2/5.png" alt="Light leak impression" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--epsilon">
+                <img src="assets/images/page-2/6.png" alt="Analog gradient print" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--zeta">
+                <img src="assets/images/page-2/7.png" alt="Fieldwork portrait clip" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--eta">
+                <img src="assets/images/page-2/8.png" alt="Immersive lab prototype" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--theta">
+                <img src="assets/images/page-2/9.png" alt="Material study close-up" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--iota">
+                <img src="assets/images/page-2/10.png" alt="Transit inspired light ribbon" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--kappa">
+                <img src="assets/images/page-2/light.png" alt="Studio light refraction" loading="lazy" />
+              </figure>
+              <figure class="studio-collage__tile studio-collage__tile--lambda">
+                <img src="assets/images/page-2/Inside Subway.png" alt="Inside subway carriage perspective" loading="lazy" />
+              </figure>
+            </div>
           </div>
         </section>
       </main>
-      <footer class="site-footer">
+            <footer class="site-footer">
         <div class="site-footer__inner">
           <span>© <span id="year"></span> Collage Studio Collective</span>
           <a href="mailto:hello@collage.studio" class="text-brand">hello@collage.studio</a>
@@ -84,4 +106,5 @@
     </script>
   </body>
 </html>
+
 

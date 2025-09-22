@@ -1,26 +1,34 @@
-﻿(function () {
-  const playlistTracks = Array.from(document.querySelectorAll('[data-playlist-track]'));
-  playlistTracks.forEach((track) => {
-    track.addEventListener('mouseenter', () => {
-      track.classList.add('playlist__track--active');
-    });
-    track.addEventListener('mouseleave', () => {
-      track.classList.remove('playlist__track--active');
-    });
-  });
-
-  if (playlistTracks.length) {
-    const totalDuration = playlistTracks.reduce((total, track) => {
-      const minutes = Number(track.dataset.minutes || 0);
-      const seconds = Number(track.dataset.seconds || 0);
-      return total + minutes * 60 + seconds;
-    }, 0);
-
-    const summary = document.querySelector('[data-playlist-summary]');
-    if (summary) {
-      const minutes = Math.floor(totalDuration / 60);
-      const seconds = String(totalDuration % 60).padStart(2, '0');
-      summary.textContent = `${minutes}m ${seconds}s curated for focus`;
-    }
+(function () {
+  const collage = document.querySelector('[data-collage]');
+  if (!collage) {
+    return;
   }
+
+  let frame = null;
+
+  const updatePointer = (event) => {
+    if (frame) {
+      cancelAnimationFrame(frame);
+    }
+
+    frame = requestAnimationFrame(() => {
+      const rect = collage.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width;
+      const y = (event.clientY - rect.top) / rect.height;
+
+      collage.style.setProperty('--pointer-x', x.toFixed(3));
+      collage.style.setProperty('--pointer-y', y.toFixed(3));
+      collage.style.setProperty('--pointer-active', '1');
+    });
+  };
+
+  const handlePointerLeave = () => {
+    if (frame) {
+      cancelAnimationFrame(frame);
+    }
+    collage.style.setProperty('--pointer-active', '0');
+  };
+
+  collage.addEventListener('pointermove', updatePointer);
+  collage.addEventListener('pointerleave', handlePointerLeave);
 })();

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Collage Studio - Future-forward design collective</title>
+    <title>Reality Fracture - Future-forward design collective</title>
     <meta
       name="description"
       content="Collage Studio curates immersive visual stories through art direction, research, and motion. Explore our multi-page showcase."
@@ -35,43 +35,34 @@
     </script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
   </head>
-  <body class="bg-slate-100">
+  <body class="bg-slate-100" data-page-id="home">
     <div class="site-stage">
-      <header class="site-nav" data-aos="fade-down">
-        <div class="site-nav__wrapper">
-          <a class="site-nav__logo" href="index.html">Collage Studio</a>
-          <nav class="site-nav__links">
-            <a class="site-nav__link" data-site-nav-link href="index.html">Home</a>
-            <a class="site-nav__link" data-site-nav-link href="page-2.html">Studios</a>
-            <a class="site-nav__link" data-site-nav-link href="page-3.html">Insights</a>
-          </nav>
-        </div>
-      </header>
       <main class="site-stage__main site-stage__main--index">
-        <section class="collage-stage" data-aos="fade-up" id="collage" aria-label="Subway backdrop">
+        <section class="collage-stage" data-aos="fade-up" id="collage" aria-label="Reality Fracture collage">
+          <div class="collage-stage__label" data-aos="fade-down" data-aos-delay="120">Reality Fracture</div>
           <div class="collage-stage__grid">
-            <figure class="collage-stage__tile collage-stage__tile--model" style="--col-start: 1; --col-end: 5; --row-start: 1; --row-end: 5;">
+            <figure class="collage-stage__tile collage-stage__tile--model" style="--col-start: 1; --col-end: 6; --row-start: 1; --row-end: 6;">
               <img src="assets/images/index/model.png" alt="Model silhouette with neon lighting" loading="lazy" />
             </figure>
-            <figure class="collage-stage__tile collage-stage__tile--light" style="--col-start: 5; --col-end: 8; --row-start: 1; --row-end: 4;">
+            <figure class="collage-stage__tile collage-stage__tile--light" style="--col-start: 4; --col-end: 8; --row-start: 1; --row-end: 5;">
               <img src="assets/images/index/light.png" alt="Abstract subway light streaks" loading="lazy" />
             </figure>
-            <figure class="collage-stage__tile collage-stage__tile--union" style="--col-start: 8; --col-end: 13; --row-start: 1; --row-end: 6;">
+            <figure class="collage-stage__tile collage-stage__tile--union" style="--col-start: 7; --col-end: 13; --row-start: 1; --row-end: 7;">
               <img src="assets/images/index/unionsquare.png" alt="Union Square skyline at dusk" loading="lazy" />
             </figure>
-            <figure class="collage-stage__tile collage-stage__tile--face" style="--col-start: 1; --col-end: 5; --row-start: 5; --row-end: 9;">
+            <figure class="collage-stage__tile collage-stage__tile--face" style="--col-start: 2; --col-end: 7; --row-start: 5; --row-end: 11;">
               <img src="assets/images/index/face.png" alt="Soft focus commuter portrait" loading="lazy" />
             </figure>
-            <figure class="collage-stage__tile collage-stage__tile--notebook" style="--col-start: 5; --col-end: 8; --row-start: 4; --row-end: 9;">
+            <figure class="collage-stage__tile collage-stage__tile--notebook" style="--col-start: 6; --col-end: 10; --row-start: 4; --row-end: 10;">
               <img src="assets/images/index/notebook.png" alt="Sketchbook resting on subway bench" loading="lazy" />
             </figure>
-            <figure class="collage-stage__tile collage-stage__tile--texture" style="--col-start: 8; --col-end: 12; --row-start: 5; --row-end: 9;">
+            <figure class="collage-stage__tile collage-stage__tile--texture" style="--col-start: 9; --col-end: 13; --row-start: 5; --row-end: 10;">
               <img src="assets/images/index/texture.png" alt="Concrete texture close-up" loading="lazy" />
             </figure>
             <figure class="collage-stage__tile collage-stage__tile--cup" style="--col-start: 1; --col-end: 4; --row-start: 9; --row-end: 13;">
               <img src="assets/images/index/coofecup.png" alt="Takeaway coffee cup on metal surface" loading="lazy" />
             </figure>
-            <figure class="collage-stage__tile collage-stage__tile--clock" style="--col-start: 4; --col-end: 8; --row-start: 9; --row-end: 13;">
+            <figure class="collage-stage__tile collage-stage__tile--clock" style="--col-start: 4; --col-end: 9; --row-start: 8; --row-end: 13;">
               <img src="assets/images/index/timeclock.png" alt="Station clock glowing over platform" loading="lazy" />
             </figure>
             <figure class="collage-stage__tile collage-stage__tile--car" style="--col-start: 8; --col-end: 13; --row-start: 9; --row-end: 13;">
@@ -79,7 +70,22 @@
             </figure>
           </div>
         </section>
-      </main>
+</main>
+      <aside class="page-pager" data-page-pager>
+        <button class="page-pager__button page-pager__button--prev" type="button" data-page-pager-prev aria-label="Previous page">
+          <span class="page-pager__chevron">&lt;</span>
+          <span class="page-pager__hint" data-page-pager-prev-label>Back</span>
+        </button>
+        <div class="page-pager__dial" aria-hidden="true">
+          <div class="page-pager__dial-track"></div>
+          <div class="page-pager__dial-progress" data-page-pager-progress></div>
+          <span class="page-pager__dial-label" data-page-pager-label>Home</span>
+        </div>
+        <button class="page-pager__button page-pager__button--next" type="button" data-page-pager-next aria-label="Next page">
+          <span class="page-pager__hint" data-page-pager-next-label>Next</span>
+          <span class="page-pager__chevron">&gt;</span>
+        </button>
+      </aside>
     </div>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
@@ -95,6 +101,18 @@
     </script>
   </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

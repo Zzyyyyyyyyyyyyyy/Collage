@@ -5,6 +5,7 @@
 }
 
 .collage-stage {
+  position: relative;
   min-height: 100vh;
   display: flex;
   align-items: center;
@@ -20,20 +21,26 @@
   position: relative;
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
-  grid-template-rows: repeat(12, minmax(60px, 1fr));
-  gap: clamp(0.6rem, 1.4vw, 1.2rem);
-  width: min(1180px, 95vw);
-  min-height: min(780px, 92vh);
+  grid-template-rows: repeat(12, minmax(70px, 1fr));
+  gap: clamp(0.5rem, 1.1vw, 1rem);
+  width: min(1260px, 95vw);
+  min-height: min(880px, 92vh);
 }
 
 .collage-stage__tile {
   position: relative;
   grid-column: var(--col-start) / var(--col-end);
   grid-row: var(--row-start) / var(--row-end);
-  border-radius: clamp(0.85rem, 2vw, 1.6rem);
+  border-radius: clamp(0.85rem, 2vw, 1.8rem);
   overflow: hidden;
-  box-shadow: 0 22px 48px rgba(15, 23, 42, 0.28);
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.26);
   transition: transform 0.28s ease, box-shadow 0.28s ease;
+  transform-origin: center;
+  will-change: transform;
+  --tile-translate-x: 0%;
+  --tile-translate-y: 0%;
+  --tile-rotate: 0deg;
+  transform: translate(var(--tile-translate-x), var(--tile-translate-y)) rotate(var(--tile-rotate));
 }
 
 .collage-stage__tile img {
@@ -47,17 +54,129 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(148, 163, 184, 0.08), rgba(14, 165, 233, 0.12));
+  background: linear-gradient(145deg, rgba(148, 163, 184, 0.1), rgba(14, 165, 233, 0.14));
   mix-blend-mode: screen;
   opacity: 0;
   transition: opacity 0.28s ease;
 }
 
 .collage-stage__tile:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 28px 60px rgba(15, 23, 42, 0.3);
+  transform: translate(var(--tile-translate-x), calc(var(--tile-translate-y) - 0.6rem)) rotate(var(--tile-rotate));
+  box-shadow: 0 28px 60px rgba(15, 23, 42, 0.32);
 }
 
 .collage-stage__tile:hover::after {
   opacity: 1;
 }
+
+.collage-stage__tile--model {
+  --tile-rotate: -4deg;
+  --tile-translate-x: -3%;
+  --tile-translate-y: -2%;
+  z-index: 4;
+}
+
+.collage-stage__tile--light {
+  --tile-rotate: 8deg;
+  --tile-translate-x: -2%;
+  --tile-translate-y: -4%;
+  z-index: 5;
+}
+
+.collage-stage__tile--union {
+  --tile-rotate: 2deg;
+  --tile-translate-x: 2%;
+  --tile-translate-y: -3%;
+  z-index: 3;
+}
+
+.collage-stage__tile--face {
+  --tile-rotate: 6deg;
+  --tile-translate-x: -1.5%;
+  --tile-translate-y: 1%;
+  z-index: 6;
+}
+
+.collage-stage__tile--notebook {
+  --tile-rotate: -7deg;
+  --tile-translate-x: -2%;
+  --tile-translate-y: 0%;
+  z-index: 7;
+}
+
+.collage-stage__tile--texture {
+  --tile-rotate: 5deg;
+  --tile-translate-x: 1.5%;
+  --tile-translate-y: 2.5%;
+  z-index: 4;
+}
+
+.collage-stage__tile--cup {
+  --tile-rotate: -6deg;
+  --tile-translate-x: -4%;
+  --tile-translate-y: 0%;
+  z-index: 8;
+}
+
+.collage-stage__tile--clock {
+  --tile-rotate: 3deg;
+  --tile-translate-x: 0%;
+  --tile-translate-y: 4%;
+  z-index: 5;
+}
+
+.collage-stage__tile--car {
+  --tile-rotate: -3deg;
+  --tile-translate-x: 3%;
+  --tile-translate-y: 3%;
+  z-index: 6;
+}
+
+@media (max-width: 960px) {
+  .collage-stage__grid {
+    grid-template-rows: repeat(12, minmax(60px, 1fr));
+  }
+
+  .collage-stage__tile {
+    --tile-translate-x: 0%;
+    --tile-translate-y: 0%;
+  }
+}
+
+@media (max-width: 680px) {
+  .collage-stage__grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .collage-stage__tile {
+    grid-column: auto / span 3;
+    grid-row: auto / span 3;
+  }
+}
+
+.collage-stage__label {
+  position: absolute;
+  top: clamp(2rem, 6vw, 3.5rem);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  padding: clamp(0.75rem, 2vw, 1.25rem) clamp(1.4rem, 3vw, 2.25rem);
+  border-radius: clamp(1rem, 3vw, 1.75rem);
+  background: rgba(15, 23, 42, 0.72);
+  color: var(--text-inverted);
+  font-size: clamp(2.2rem, 6vw, 4.2rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 28px 60px rgba(15, 23, 42, 0.35);
+}
+
+@media (max-width: 680px) {
+  .collage-stage__label {
+    top: clamp(1.5rem, 5vw, 2.5rem);
+    font-size: clamp(1.8rem, 8vw, 2.6rem);
+    padding: clamp(0.6rem, 2vw, 0.9rem) clamp(1.1rem, 4vw, 1.6rem);
+  }
+}
+
+
