@@ -295,3 +295,105 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+.page-header {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 100;
+  text-align: center;
+  padding: clamp(1.5rem, 4vw, 3rem) clamp(1rem, 3vw, 2rem);
+  pointer-events: none;
+  width: 90%;
+  max-width: 900px;
+}
+
+.page-title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 clamp(1rem, 2vw, 1.5rem);
+}
+
+.page-description {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+.page-title--shattered {
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #f8fafc;
+  text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.8),
+               0 0 20px rgba(248, 250, 252, 0.5);
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.6));
+}
+
+.page-description--shattered {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  color: #e2e8f0;
+  letter-spacing: 0.02em;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+.page-title--drifting {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  color: #f1f5f9;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7),
+               0 0 30px rgba(241, 245, 249, 0.4);
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
+}
+
+.page-description--drifting {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 300;
+  color: #cbd5e1;
+  letter-spacing: 0.01em;
+  font-style: italic;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.page-title--chaotic {
+  font-family: Impact, 'Arial Black', sans-serif;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: #fca5a5;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.9),
+               0 0 40px rgba(220, 38, 38, 0.8),
+               0 0 60px rgba(127, 29, 29, 0.6);
+  transform: skewX(-5deg);
+  filter: drop-shadow(0 6px 16px rgba(220, 38, 38, 0.6));
+}
+
+.page-description--chaotic {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 600;
+  color: #fecaca;
+  letter-spacing: 0.05em;
+  text-transform: lowercase;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9),
+               0 0 20px rgba(220, 38, 38, 0.5);
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: clamp(1rem, 3vw, 2rem) clamp(0.75rem, 2vw, 1.5rem);
+  }
+
+  .page-title {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .page-description {
+    font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+  }
+}
