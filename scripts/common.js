@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   const pageSequence = [
     { id: 'home', label: 'Home', href: 'index.html' },
     { id: 'studios', label: 'Studios', href: 'page-2.html' },
@@ -30,7 +30,7 @@
     if (!pager || currentIndex === -1) return;
     const current = pageSequence[currentIndex];
     if (labelEl) {
-      labelEl.textContent = current.label;
+      labelEl.textContent = `${currentIndex + 1}/${pageSequence.length}`;
     }
 
     const progressRatio = pageSequence.length > 1 ? currentIndex / (pageSequence.length - 1) : 0;
@@ -64,14 +64,24 @@
     updatePagerPresentation();
 
     if (prevButton) {
-      prevButton.addEventListener('click', () => {
-        goToIndex(currentIndex - 1);
+      prevButton.addEventListener('click', (e) => {
+        if (!prevButton.hasAttribute('disabled')) {
+          const target = prevButton.dataset.target || pageSequence[currentIndex - 1]?.href;
+          if (target) {
+            window.location.href = target;
+          }
+        }
       });
     }
 
     if (nextButton) {
-      nextButton.addEventListener('click', () => {
-        goToIndex(currentIndex + 1);
+      nextButton.addEventListener('click', (e) => {
+        if (!nextButton.hasAttribute('disabled')) {
+          const target = nextButton.dataset.target || pageSequence[currentIndex + 1]?.href;
+          if (target) {
+            window.location.href = target;
+          }
+        }
       });
     }
 
@@ -110,6 +120,7 @@
     });
   }
 
+  // Initialize AOS animations
   if (window.AOS) {
     window.AOS.init({
       duration: 900,
@@ -119,6 +130,3 @@
     });
   }
 })();
-
-
-

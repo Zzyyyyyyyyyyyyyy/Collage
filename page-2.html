@@ -1,110 +1,71 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Collage Studio — Distributed studio network</title>
-    <meta
-      name="description"
-      content="Explore the Collage Studio network of distributed labs, their case studies, and the shared moodboard library."
-    />
+    <title>Collage - Page 2</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
     <link rel="stylesheet" href="styles/common.css" />
     <link rel="stylesheet" href="styles/page-2.css" />
-    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              brand: {
-                DEFAULT: '#0ea5e9',
-                sea: '#22d3ee',
-                dusk: '#6366f1',
-              },
-            },
-          },
-        },
-      };
-    </script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body class="bg-slate-100" data-page-id="studios">
-    <div class="site-stage">
-      <main class="site-stage__main">
-        <section class="section-shell" data-aos="fade-up" id="studio-collage">
-          <div class="section-shell__header" data-aos="fade-up" data-aos-delay="60">
-            <h1 class="section-shell__title">Drifting Memories</h1>
-          </div>
+  <body class="bg-slate-50" data-page-id="studios">
 
-          <div class="studio-collage" data-aos="zoom-in" data-aos-delay="120">
-            <div class="studio-collage__halo studio-collage__halo--outer"></div>
-            <div class="studio-collage__halo studio-collage__halo--inner"></div>
-            <div class="studio-collage__grid">
-              <figure class="studio-collage__tile studio-collage__tile--alpha">
-                <img src="assets/images/page-2/2.png" alt="Studio residency moodboard layers" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--beta">
-                <img src="assets/images/page-2/3.png" alt="Research sketches on tracing paper" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--gamma">
-                <img src="assets/images/page-2/4.png" alt="Topographic textile swatches" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--delta">
-                <img src="assets/images/page-2/5.png" alt="Light leak impression" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--epsilon">
-                <img src="assets/images/page-2/6.png" alt="Analog gradient print" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--zeta">
-                <img src="assets/images/page-2/7.png" alt="Fieldwork portrait clip" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--eta">
-                <img src="assets/images/page-2/8.png" alt="Immersive lab prototype" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--theta">
-                <img src="assets/images/page-2/9.png" alt="Material study close-up" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--iota">
-                <img src="assets/images/page-2/10.png" alt="Transit inspired light ribbon" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--kappa">
-                <img src="assets/images/page-2/light.png" alt="Studio light refraction" loading="lazy" />
-              </figure>
-              <figure class="studio-collage__tile studio-collage__tile--lambda">
-                <img src="assets/images/page-2/Inside Subway.png" alt="Inside subway carriage perspective" loading="lazy" />
-              </figure>
-            </div>
-          </div>
-        </section>
-      </main>
-            <footer class="site-footer">
-        <div class="site-footer__inner">
-          <span>© <span id="year"></span> Collage Studio Collective</span>
-          <a href="mailto:hello@collage.studio" class="text-brand">hello@collage.studio</a>
+    <div class="page-transition" id="pageTransition"></div>
+
+    <main class="collage-page">
+      <div class="collage-grid">
+        <div class="collage-item">
+          <img src="assets/images/page-2/light.png" alt="Background" />
         </div>
-      </footer>
-    </div>
+        <div class="collage-item" data-aos="fade-down-right" data-aos-delay="200" data-aos-duration="800">
+          <img src="assets/images/page-2/2.png" alt="Studio 1" />
+        </div>
+        <div class="collage-item" data-aos="fade-down-left" data-aos-delay="300" data-aos-duration="800">
+          <img src="assets/images/page-2/3.png" alt="Studio 2" />
+        </div>
+        <div class="collage-item" data-aos="fade-up-right" data-aos-delay="400" data-aos-duration="800">
+          <img src="assets/images/page-2/4.png" alt="Studio 3" />
+        </div>
+        <div class="collage-item" data-aos="fade-up" data-aos-delay="500" data-aos-duration="800">
+          <img src="assets/images/page-2/5.png" alt="Studio 4" />
+        </div>
+        <div class="collage-item" data-aos="fade-down" data-aos-delay="600" data-aos-duration="800">
+          <img src="assets/images/page-2/6.png" alt="Studio 5" />
+        </div>
+        <div class="collage-item" data-aos="fade-up-left" data-aos-delay="700" data-aos-duration="800">
+          <img src="assets/images/page-2/7.png" alt="Studio 6" />
+        </div>
+        <div class="collage-item" data-aos="fade-right" data-aos-delay="800" data-aos-duration="800">
+          <img src="assets/images/page-2/8.png" alt="Studio 7" />
+        </div>
+        <div class="collage-item" data-aos="fade-left" data-aos-delay="900" data-aos-duration="800">
+          <img src="assets/images/page-2/9.png" alt="Studio 8" />
+        </div>
+        <div class="collage-item" data-aos="fade-down-right" data-aos-delay="1000" data-aos-duration="800">
+          <img src="assets/images/page-2/10.png" alt="Studio 9" />
+        </div>
+      </div>
+    </main>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
-    <script src="scripts/common.js" defer></script>
-    <script src="scripts/page-2.js" defer></script>
-    <script>
-      document.addEventListener('DOMContentLoaded', () => {
-        const yearEl = document.getElementById('year');
-        if (yearEl) {
-          yearEl.textContent = new Date().getFullYear();
-        }
-      });
-    </script>
+    <aside class="page-pager" data-page-pager>
+      <button class="page-pager__button page-pager__button--prev" type="button" data-page-pager-prev data-transition="flip" data-target="index.html" aria-label="Previous page">
+        <span class="page-pager__chevron">&lt;</span>
+      </button>
+      <div class="page-pager__dial">
+        <div class="page-pager__dial-track"></div>
+        <div class="page-pager__dial-progress" data-page-pager-progress style="--pager-progress: 0.5"></div>
+        <span class="page-pager__dial-label" data-page-pager-label>2/3</span>
+      </div>
+      <button class="page-pager__button page-pager__button--next" type="button" data-page-pager-next data-transition="fade-zoom" data-target="page-3.html" aria-label="Next page">
+        <span class="page-pager__chevron">&gt;</span>
+      </button>
+    </aside>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="scripts/common.js"></script>
   </body>
 </html>
-
-

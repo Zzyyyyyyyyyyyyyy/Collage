@@ -1,34 +1,16 @@
 (function () {
-  const collage = document.querySelector('[data-collage]');
-  if (!collage) {
-    return;
-  }
+  const clipShapes = [
+    'clip-torn-1',
+    'clip-torn-2',
+    'clip-torn-3',
+    'clip-torn-4',
+    'clip-torn-5',
+  ];
 
-  let frame = null;
+  const items = document.querySelectorAll('[data-page-id="insights"] .collage-item:not(:nth-child(1)) img');
 
-  const updatePointer = (event) => {
-    if (frame) {
-      cancelAnimationFrame(frame);
-    }
-
-    frame = requestAnimationFrame(() => {
-      const rect = collage.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width;
-      const y = (event.clientY - rect.top) / rect.height;
-
-      collage.style.setProperty('--pointer-x', x.toFixed(3));
-      collage.style.setProperty('--pointer-y', y.toFixed(3));
-      collage.style.setProperty('--pointer-active', '1');
-    });
-  };
-
-  const handlePointerLeave = () => {
-    if (frame) {
-      cancelAnimationFrame(frame);
-    }
-    collage.style.setProperty('--pointer-active', '0');
-  };
-
-  collage.addEventListener('pointermove', updatePointer);
-  collage.addEventListener('pointerleave', handlePointerLeave);
+  items.forEach((img) => {
+    const randomShape = clipShapes[Math.floor(Math.random() * clipShapes.length)];
+    img.classList.add(randomShape);
+  });
 })();

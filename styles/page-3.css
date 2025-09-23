@@ -1,154 +1,296 @@
-/* Page 3 bespoke styling */
-.insight-section {
-  display: grid;
-  gap: clamp(2rem, 5vw, 3.5rem);
-}
-
-.insight-section__header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-}
-
-.insight-section__title {
-  margin: 0;
-  font-size: clamp(2.2rem, 5vw, 3.2rem);
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.insight-section__body {
-  display: grid;
-  gap: clamp(1.75rem, 4vw, 2.75rem);
-}
-
-.insight-collage {
+[data-page-id="insights"] .collage-page {
   position: relative;
-  padding: clamp(2.25rem, 5vw, 3.5rem);
-  border-radius: clamp(2rem, 5vw, 3.25rem);
-  background:
-    linear-gradient(135deg, rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.55)),
-    var(--collage-background, #0f172a) center/cover no-repeat;
-  border: 1px solid rgba(148, 163, 184, 0.35);
-  box-shadow: 0 40px 68px rgba(15, 23, 42, 0.32);
+  min-height: 100vh;
+  padding: 2rem;
   overflow: hidden;
-  isolation: isolate;
 }
 
-.insight-collage::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(circle at 28% 18%, rgba(59, 130, 246, 0.38), transparent 60%),
-    radial-gradient(circle at 72% 72%, rgba(14, 165, 233, 0.28), transparent 62%);
-  opacity: 0.7;
-  pointer-events: none;
-  mix-blend-mode: screen;
-}
-
-.insight-collage::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(
-    circle at calc(var(--pointer-x, 0.5) * 100%) calc(var(--pointer-y, 0.5) * 100%),
-    rgba(14, 165, 233, 0.4),
-    transparent 55%
-  );
-  opacity: var(--pointer-active, 0);
-  transition: opacity 0.25s ease;
-  pointer-events: none;
-  mix-blend-mode: screen;
-}
-
-.insight-collage__grid {
+[data-page-id="insights"] .collage-grid {
   position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  grid-auto-rows: minmax(120px, 1fr);
-  grid-auto-flow: dense;
-  gap: clamp(0.9rem, 2.2vw, 1.35rem);
+  max-width: 1600px;
+  width: 100%;
+  height: 90vh;
+  margin: 0 auto;
 }
 
-.insight-collage__item {
-  border-radius: clamp(1.25rem, 3.25vw, 1.9rem);
-  overflow: hidden;
-  border: 1px solid rgba(148, 163, 184, 0.25);
-  backdrop-filter: blur(4px);
-  background: rgba(15, 23, 42, 0.45);
-  box-shadow: 0 24px 42px rgba(15, 23, 42, 0.24);
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
+[data-page-id="insights"] .collage-item {
+  position: absolute;
+  transition: transform 0.5s ease, filter 0.3s ease;
+  overflow: visible;
 }
 
-.insight-collage__item:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 32px 60px rgba(15, 23, 42, 0.28);
+[data-page-id="insights"] .collage-item:hover {
+  transform: scale(1.12) rotate(0deg) !important;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.4));
+  z-index: 100;
 }
 
-.insight-collage__item img {
+[data-page-id="insights"] .collage-item img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 
-.insight-collage__item--xl {
-  grid-column: span 3;
-  grid-row: span 3;
+[data-page-id="insights"] .collage-item:nth-child(1) {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
 }
 
-.insight-collage__item--wide {
-  grid-column: span 3;
-  grid-row: span 2;
+[data-page-id="insights"] .collage-item:nth-child(1) img {
+  clip-path: none;
+  filter: brightness(0.85);
 }
 
-.insight-collage__item--tall {
-  grid-column: span 2;
-  grid-row: span 4;
+[data-page-id="insights"] .collage-item:nth-child(1):hover {
+  transform: none !important;
+  filter: brightness(0.85);
+  z-index: 0;
 }
 
-.insight-collage__item--medium {
-  grid-column: span 2;
-  grid-row: span 2;
+[data-page-id="insights"] .collage-item:not(:nth-child(1)) img {
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.3));
 }
 
-.insight-collage__item--strip {
-  grid-column: span 4;
-  grid-row: span 2;
+.clip-torn-1 {
+  clip-path: polygon(
+    8% 2%, 18% 5%, 32% 1%, 45% 4%, 58% 2%, 72% 6%, 85% 3%, 96% 8%,
+    98% 22%, 95% 38%, 99% 52%, 96% 68%, 98% 82%, 94% 95%,
+    82% 97%, 68% 94%, 52% 98%, 38% 96%, 22% 98%, 8% 94%,
+    3% 82%, 6% 68%, 2% 52%, 5% 38%, 1% 22%, 4% 8%
+  );
 }
 
-@media (max-width: 960px) {
-  .insight-collage__grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+.clip-torn-2 {
+  clip-path: polygon(
+    5% 8%, 15% 3%, 28% 6%, 42% 2%, 55% 5%, 68% 1%, 82% 4%, 95% 9%,
+    97% 24%, 94% 42%, 98% 58%, 95% 72%, 99% 88%, 92% 96%,
+    78% 98%, 62% 95%, 48% 99%, 32% 94%, 18% 97%, 6% 93%,
+    2% 76%, 5% 58%, 1% 42%, 4% 24%, 2% 12%
+  );
+}
+
+.clip-torn-3 {
+  clip-path: polygon(
+    10% 5%, 22% 8%, 35% 3%, 48% 7%, 62% 4%, 75% 9%, 88% 6%, 96% 12%,
+    99% 28%, 96% 45%, 98% 62%, 94% 78%, 97% 92%, 88% 98%,
+    72% 96%, 58% 99%, 42% 95%, 28% 98%, 12% 94%, 4% 88%,
+    1% 72%, 4% 55%, 2% 38%, 6% 22%, 3% 8%
+  );
+}
+
+.clip-torn-4 {
+  clip-path: polygon(
+    7% 10%, 20% 6%, 33% 9%, 46% 5%, 59% 8%, 73% 4%, 86% 7%, 95% 14%,
+    98% 30%, 95% 46%, 99% 60%, 96% 75%, 98% 90%, 90% 97%,
+    75% 95%, 60% 98%, 45% 94%, 30% 97%, 15% 93%, 5% 87%,
+    2% 70%, 5% 54%, 1% 38%, 4% 20%, 2% 10%
+  );
+}
+
+.clip-torn-5 {
+  clip-path: polygon(
+    12% 4%, 25% 7%, 38% 3%, 52% 6%, 65% 2%, 78% 5%, 90% 9%, 97% 15%,
+    99% 32%, 96% 48%, 98% 64%, 95% 80%, 99% 94%, 85% 98%,
+    70% 96%, 55% 99%, 40% 95%, 25% 98%, 10% 95%, 3% 85%,
+    1% 68%, 4% 50%, 2% 32%, 5% 16%, 3% 6%
+  );
+}
+
+[data-page-id="insights"] .collage-item:nth-child(2) {
+  top: 6%;
+  left: 10%;
+  width: 24%;
+  aspect-ratio: 3/4;
+  transform: rotate(-12deg);
+  z-index: 2;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(3) {
+  top: 8%;
+  right: 15%;
+  width: 20%;
+  aspect-ratio: 4/5;
+  transform: rotate(18deg);
+  z-index: 3;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(4) {
+  top: 32%;
+  left: 6%;
+  width: 22%;
+  aspect-ratio: 1;
+  transform: rotate(8deg);
+  z-index: 4;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(5) {
+  bottom: 38%;
+  left: 32%;
+  width: 26%;
+  aspect-ratio: 5/6;
+  transform: rotate(-15deg);
+  z-index: 5;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(6) {
+  top: 15%;
+  right: 6%;
+  width: 21%;
+  aspect-ratio: 3/4;
+  transform: rotate(-8deg);
+  z-index: 6;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(7) {
+  bottom: 25%;
+  left: 12%;
+  width: 23%;
+  aspect-ratio: 4/5;
+  transform: rotate(20deg);
+  z-index: 7;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(8) {
+  bottom: 30%;
+  right: 25%;
+  width: 25%;
+  aspect-ratio: 1;
+  transform: rotate(-10deg);
+  z-index: 8;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(9) {
+  bottom: 6%;
+  right: 10%;
+  width: 22%;
+  aspect-ratio: 4/5;
+  transform: rotate(12deg);
+  z-index: 9;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(10) {
+  top: 50%;
+  right: 4%;
+  width: 19%;
+  aspect-ratio: 3/4;
+  transform: rotate(-18deg);
+  z-index: 10;
+}
+
+[data-page-id="insights"] .collage-item:nth-child(11) {
+  top: 55%;
+  left: 5%;
+  width: 20%;
+  aspect-ratio: 4/5;
+  transform: rotate(15deg);
+  z-index: 11;
+}
+
+@media (max-width: 1024px) {
+  [data-page-id="insights"] .collage-grid {
+    height: 80vh;
   }
 
-  .insight-collage__item--strip {
-    grid-column: span 4;
+  [data-page-id="insights"] .collage-item:nth-child(2),
+  [data-page-id="insights"] .collage-item:nth-child(3),
+  [data-page-id="insights"] .collage-item:nth-child(4),
+  [data-page-id="insights"] .collage-item:nth-child(5),
+  [data-page-id="insights"] .collage-item:nth-child(6),
+  [data-page-id="insights"] .collage-item:nth-child(7),
+  [data-page-id="insights"] .collage-item:nth-child(8),
+  [data-page-id="insights"] .collage-item:nth-child(9),
+  [data-page-id="insights"] .collage-item:nth-child(10),
+  [data-page-id="insights"] .collage-item:nth-child(11) {
+    width: 32%;
+  }
+
+  .clip-torn-1 {
+    clip-path: polygon(10% 5%, 25% 3%, 45% 6%, 65% 2%, 85% 7%, 95% 15%, 98% 35%, 96% 65%, 98% 85%, 88% 95%, 65% 98%, 45% 95%, 25% 98%, 10% 93%, 2% 75%, 5% 50%, 2% 25%, 5% 10%);
+  }
+
+  .clip-torn-2 {
+    clip-path: polygon(8% 8%, 22% 5%, 42% 8%, 62% 4%, 82% 9%, 96% 18%, 98% 38%, 95% 62%, 99% 82%, 85% 96%, 62% 98%, 42% 94%, 22% 97%, 8% 90%, 3% 70%, 6% 50%, 2% 30%, 6% 12%);
+  }
+
+  .clip-torn-3 {
+    clip-path: polygon(12% 6%, 28% 4%, 48% 7%, 68% 3%, 88% 8%, 97% 20%, 99% 40%, 96% 60%, 98% 88%, 82% 97%, 60% 99%, 40% 95%, 20% 98%, 8% 88%, 2% 65%, 5% 45%, 1% 25%, 5% 10%);
+  }
+
+  .clip-torn-4 {
+    clip-path: polygon(10% 8%, 26% 6%, 46% 9%, 66% 5%, 86% 10%, 96% 22%, 98% 42%, 95% 66%, 99% 86%, 84% 96%, 64% 98%, 44% 94%, 24% 97%, 10% 89%, 3% 68%, 6% 48%, 2% 28%, 6% 12%);
+  }
+
+  .clip-torn-5 {
+    clip-path: polygon(14% 7%, 30% 5%, 50% 8%, 70% 4%, 90% 9%, 97% 24%, 99% 44%, 96% 68%, 98% 90%, 80% 97%, 58% 99%, 38% 95%, 18% 98%, 6% 86%, 2% 62%, 5% 42%, 1% 22%, 5% 9%);
   }
 }
 
-@media (max-width: 640px) {
-  .insight-section__header {
-    justify-content: center;
+@media (max-width: 768px) {
+  [data-page-id="insights"] .collage-grid {
+    height: 70vh;
   }
 
-  .insight-collage {
-    padding: clamp(1.75rem, 6vw, 2.5rem);
+  [data-page-id="insights"] .collage-item:nth-child(2) {
+    top: 4%;
+    left: 6%;
+    width: 40%;
   }
 
-  .insight-collage__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-rows: minmax(140px, 1fr);
+  [data-page-id="insights"] .collage-item:nth-child(3) {
+    top: 5%;
+    right: 8%;
+    width: 38%;
   }
 
-  .insight-collage__item--xl,
-  .insight-collage__item--wide,
-  .insight-collage__item--tall,
-  .insight-collage__item--medium,
-  .insight-collage__item--strip {
-    grid-column: span 2;
-    grid-row: span 2;
+  [data-page-id="insights"] .collage-item:nth-child(4) {
+    top: 28%;
+    left: 4%;
+    width: 42%;
+  }
+
+  [data-page-id="insights"] .collage-item:nth-child(5) {
+    bottom: 40%;
+    left: 28%;
+    width: 44%;
+  }
+
+  [data-page-id="insights"] .collage-item:nth-child(6) {
+    top: 20%;
+    right: 4%;
+    width: 40%;
+  }
+
+  [data-page-id="insights"] .collage-item:nth-child(7) {
+    bottom: 20%;
+    left: 6%;
+    width: 42%;
+  }
+
+  [data-page-id="insights"] .collage-item:nth-child(8) {
+    bottom: 26%;
+    right: 20%;
+    width: 45%;
+  }
+
+  [data-page-id="insights"] .collage-item:nth-child(9) {
+    bottom: 4%;
+    right: 6%;
+    width: 40%;
+  }
+
+  [data-page-id="insights"] .collage-item:nth-child(10) {
+    top: 52%;
+    right: 2%;
+    width: 38%;
+  }
+
+  [data-page-id="insights"] .collage-item:nth-child(11) {
+    top: 58%;
+    left: 3%;
+    width: 40%;
   }
 }
