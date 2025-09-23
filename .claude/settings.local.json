@@ -1,7 +1,12 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git config:*)"
+      "Bash(git config:*)",
+      "mcp__magicui__getUIComponents",
+      "mcp__magicui__getTextAnimations",
+      "mcp__magicui__getBackgrounds",
+      "mcp__magicui__getSpecialEffects",
+      "mcp__magicui__getButtons"
     ],
     "deny": [],
     "ask": []
